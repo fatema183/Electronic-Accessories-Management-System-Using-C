@@ -50,7 +50,7 @@ Electronic-Accessories-Management/
 **1. Clone the repository:**
 
 ```bash
-git clone https://github.com/your-username/your-repository-name.git
+git clone https://github.com/fatema183/Electronic-Accessories-Management-System-Using-C.git
 ```
 
 **2. Navigate to the project directory:**
